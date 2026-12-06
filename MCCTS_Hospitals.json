@@ -800,7 +800,7 @@
     "Notes2": ""
   },
   {
-    "Hospital": "Pilgrim Hospital.United Lincolnshire Hospitals",
+    "Hospital": "Pilgrim Hospital Boston",
     "Hospital Code": "PIL",
     "Department": "Rear access",
     "W3W": "swing.trails.last",
@@ -898,7 +898,7 @@
   {
     "Hospital": "Rainbows Hospice",
     "Hospital Code": "",
-    "Department": "",
+    "Department": "Main Entrance",
     "W3W": "apaces.tailwind.master",
     "Notes1": "*",
     "Notes2": ""
@@ -971,14 +971,14 @@
     "Hospital": "Royal Stoke University Hospital",
     "Hospital Code": "RSUH",
     "Department": "Main Entrance/PICU",
-    "W3W": "stras.pilots.shaky",
+    "W3W": "acute.song.pipes",
     "Notes1": "*",
     "Notes2": ""
   },
   {
     "Hospital": "Royal Stoke University Hospital",
     "Hospital Code": "RSUH",
-    "Department": "Neos",
+    "Department": "Maternity",
     "W3W": "cute.dash.proven",
     "Notes1": "*",
     "Notes2": ""
@@ -1190,6 +1190,14 @@
     "W3W": "Movie.Drag.Shins",
     "Notes1": "",
     "Notes2": ""
+  },
+  {
+    "Hospital": "Trafford General Hospital",
+    "Hospital Code": "TRAF",
+    "Department": "ED",
+    "W3W": "beats.video.oath",
+    "Notes1": "*",
+    "Notes2": "Close after 20:00"
   },
   {
     "Hospital": "Tunbridge Wells Hospital",
