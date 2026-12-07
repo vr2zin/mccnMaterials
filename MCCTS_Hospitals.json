@@ -930,6 +930,14 @@
   {
     "Hospital": "Royal Bolton Hospital",
     "Hospital Code": "RBO",
+    "Department": "Maternity/Neos",
+    "W3W": "easy.scales.tops",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Royal Bolton Hospital",
+    "Hospital Code": "RBO",
     "Department": "ED",
     "W3W": "Refuse.Ledge.Become",
     "Notes1": "*",
