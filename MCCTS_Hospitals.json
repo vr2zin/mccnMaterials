@@ -1280,6 +1280,14 @@
     "Notes2": ""
   },
   {
+    "Hospital": "Walsall Manor Hospital",
+    "Hospital Code": "",
+    "Department": "ITU",
+    "W3W": "crush.incomes.neat",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
     "Hospital": "Warwick Hospital.South Warwickshire",
     "Hospital Code": "WARW",
     "Department": "ED/Neos",
