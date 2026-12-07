@@ -1016,19 +1016,19 @@
     "Notes2": ""
   },
   {
-    "Hospital": "Russells Hall Hospital.Dudley Group",
+    "Hospital": "Russells Hall Hospital",
     "Hospital Code": "RUS",
     "Department": "Main Entrance",
-    "W3W": "Smiled.Ritual.Spine",
-    "Notes1": "",
+    "W3W": "chops.chops.deputy",
+    "Notes1": "*",
     "Notes2": ""
   },
   {
-    "Hospital": "Russells Hall Hospital.Dudley Group",
+    "Hospital": "Russells Hall Hospital",
     "Hospital Code": "RUS",
-    "Department": "ED",
-    "W3W": "Noble.Lower.Coffee",
-    "Notes1": "",
+    "Department": "Maternity",
+    "W3W": "wide.hosts.chains",
+    "Notes1": "*",
     "Notes2": ""
   },
   {
