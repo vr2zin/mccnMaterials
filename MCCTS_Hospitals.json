@@ -1018,6 +1018,14 @@
   {
     "Hospital": "Russells Hall Hospital",
     "Hospital Code": "RUS",
+    "Department": "ED/ITU",
+    "W3W": "noble.lower.coffee",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Russells Hall Hospital",
+    "Hospital Code": "RUS",
     "Department": "Main Entrance",
     "W3W": "chops.chops.deputy",
     "Notes1": "*",
