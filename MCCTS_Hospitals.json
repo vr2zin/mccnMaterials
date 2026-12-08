@@ -16,6 +16,30 @@
     "Notes2": ""
   },
   {
+    "Hospital": "Badby Park Neuro Rehab Care Home",
+    "Hospital Code": "",
+    "Department": "Main Entrance",
+    "W3W": "hurls.term.retailing",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Barnsley Hospital",
+    "Hospital Code": "",
+    "Department": "ED",
+    "W3W": "gossip.scuba.hails",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Birmingham Airport",
+    "Hospital Code": "",
+    "Department": "Signature Lounge",
+    "W3W": "police.horn.coins",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
     "Hospital": "Birmingham Children's Hospital",
     "Hospital Code": "BCH",
     "Department": "Main Entrance/PICU",
@@ -332,6 +356,14 @@
     "Hospital Code": "EBH",
     "Department": "Maternity",
     "W3W": "lovely.stocks.dent",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Hinchingbrooke Hospital",
+    "Hospital Code": "",
+    "Department": "ED",
+    "W3W": "buzz.hides.social",
     "Notes1": "*",
     "Notes2": ""
   },
@@ -1034,7 +1066,7 @@
   {
     "Hospital": "Royal Stoke University Hospital",
     "Hospital Code": "RSUH",
-    "Department": "Maternity",
+    "Department": "Maternity/NICU",
     "W3W": "cute.dash.proven",
     "Notes1": "*",
     "Notes2": ""
@@ -1124,6 +1156,14 @@
     "Hospital Code": "",
     "Department": "Maternity",
     "W3W": "enable.moods.sofa",
+    "Notes1": "*",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Shropshire Women and Child",
+    "Hospital Code": "",
+    "Department": "Neos",
+    "W3W": "marine.offers.mute",
     "Notes1": "*",
     "Notes2": ""
   },
@@ -1373,6 +1413,14 @@
     "Department": "Neos",
     "W3W": "Stores.Admire.Deny",
     "Notes1": "",
+    "Notes2": ""
+  },
+  {
+    "Hospital": "Ysbyty Gwynedd (Bangor)",
+    "Hospital Code": "",
+    "Department": "Maternity/AICU",
+    "W3W": "erase.seat.surnames",
+    "Notes1": "*",
     "Notes2": ""
   },
   {
