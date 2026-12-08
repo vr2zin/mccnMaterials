@@ -911,6 +911,13 @@
     "Notes1": "",
     "Notes2": ""
   },
+    "Hospital": "Queen Elizabeth Hospital Birmingham",
+    "Hospital Code": "QEB",
+    "Department": "Radiotherapy/Cancer Unit",
+    "W3W": "order.bugs.flock",
+    "Notes1": "*",
+    "Notes2": ""
+  },
   {
     "Hospital": "Queen Elizabeth Hospital.Kings Lynn",
     "Hospital Code": "QEKL",
