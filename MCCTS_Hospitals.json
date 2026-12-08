@@ -906,13 +906,6 @@
   {
     "Hospital": "Queen Elizabeth Hospital Birmingham",
     "Hospital Code": "QEB",
-    "Department": "Radiology",
-    "W3W": "Grants.Filled.Roof",
-    "Notes1": "",
-    "Notes2": ""
-  },
-    "Hospital": "Queen Elizabeth Hospital Birmingham",
-    "Hospital Code": "QEB",
     "Department": "Radiotherapy/Cancer Unit",
     "W3W": "order.bugs.flock",
     "Notes1": "*",
