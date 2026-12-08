@@ -1009,7 +1009,7 @@
   },
   {
     "Hospital": "Bristol Royal Hospital for Children & Bristol Royal Infirmary",
-    "Hospital Code": "BRIOR RCH",
+    "Hospital Code": "BRI/RCH",
     "Department": "Main Entrance/ED",
     "W3W": "Piper.Critic.Open",
     "Notes1": "",
@@ -1017,7 +1017,7 @@
   },
   {
     "Hospital": "Bristol Royal Hospital for Children & Bristol Royal Infirmary",
-    "Hospital Code": "BRIOR RCH",
+    "Hospital Code": "BRI/RCH",
     "Department": "PICU",
     "W3W": "tubes.thick.star",
     "Notes1": "*",
